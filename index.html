@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mudlark</title>
+<style>html,body{color:#f1ead9;background:#1d1b14;height:100%;margin:0;font:500 14px/1.45 Avenir Next,Segoe UI,system-ui,sans-serif;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#vig{pointer-events:none;background:radial-gradient(#0000 55%,#0e0a046b);position:fixed;inset:0}#speed{text-align:right;text-shadow:0 1px 6px #0000008c;pointer-events:none;position:fixed;bottom:22px;right:28px}#speed b{font-variant-numeric:tabular-nums;font-size:46px;font-weight:600;line-height:1}#speed span{opacity:.8;margin-left:6px}#help{text-shadow:0 1px 5px #000000b3;pointer-events:none;transition:opacity 1.2s;position:fixed;bottom:24px;left:28px}#help div{margin-top:4px}kbd{background:#140f089e;border-radius:4px;margin-right:3px;padding:2px 6px;font:600 12px ui-monospace,Menlo,monospace}#menu{box-sizing:border-box;opacity:0;visibility:hidden;background:linear-gradient(90deg,#12100cd1,#12100c80 42%,#0000 72%);flex-direction:column;justify-content:safe center;gap:28px;padding:32px clamp(20px,6vw,88px);transition:opacity .35s,visibility .35s;display:flex;position:fixed;inset:0;overflow:auto}#menu>*{max-width:460px}.menu #menu{opacity:1;visibility:visible;transition:opacity .35s,visibility}.menu #speed,.menu #help{visibility:hidden}#menu h1{letter-spacing:-.03em;margin:0;font-size:clamp(48px,7vw,84px);font-weight:700;line-height:.95}#levels{gap:12px;display:grid}#menu button{font:inherit;color:inherit;text-align:left;cursor:pointer;background:#18150fb8;border:1px solid #f1ead933;border-radius:10px;transition:background .15s,border-color .15s}#menu button:hover,#menu button:focus-visible{background:#3e3424d9;border-color:#f08a4b;outline:none}.level{grid-template-columns:96px 1fr auto;align-items:center;gap:16px;padding:10px 16px 10px 10px;display:grid}.level strong{font-size:20px;font-weight:600;display:block}.blurb{opacity:.82}#resume{align-self:flex-start;padding:12px 20px;font-size:17px;font-weight:600}#resume[hidden]{display:none}.map{border-radius:6px;width:96px;height:96px;display:block}.map .road{fill:none;stroke-width:3.4px;stroke-linejoin:round}.map .start{fill:#f0641e;stroke:#fff;stroke-width:1px}.forest .land{fill:#4a5427}.forest .mud{fill:#4b3421}.forest .pool{fill:#7f9aa6}.forest .road{stroke:#a07a50}.winter .land{fill:#a9b8d0}.winter .ice{fill:#3d6f8c}.winter .pool{fill:#54748a}.winter .road{stroke:#6d7a92}#keys{opacity:.85}#keys div{margin-top:5px}.leaving #menu{opacity:0}@media (height<=640px){#keys{display:none}}@media (width<=700px){#menu{background:#12100c99}}#load{text-align:center;background:#1d1b14;place-items:center;padding:24px;transition:opacity .6s;display:grid;position:fixed;inset:0}</style>
+  <script type="module" crossorigin src="./assets/index-BkZMW2m-.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-DBo3a4fC.js">
+  <link rel="modulepreload" crossorigin href="./assets/rapier-Bk9zrqjz.js">
+</head>
+<body>
+<div id="vig"></div>
+<div id="speed"><b>0</b><span>km/h</span></div>
+<div id="help">
+  <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows to drive</div><div><kbd>Space</kbd> handbrake</div>
+  <div><kbd>R</kbd> flip upright &nbsp;<kbd>N</kbd> fresh ground</div><div><kbd>L</kbd> lights &nbsp;<kbd>Esc</kbd> menu</div><div><kbd>M</kbd> sound &nbsp;<kbd>H</kbd> hide help &nbsp;scroll to zoom</div>
+</div>
+<main id="menu">
+  <h1>Mudlark</h1>
+  <button id="resume" type="button" hidden>Resume</button>
+  <div id="levels"></div>
+  <div id="keys"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> drive &nbsp;<kbd>Space</kbd> handbrake &nbsp;<kbd>L</kbd> lights</div></div>
+</main>
+<div id="load">Shaping the terrain…</div>
+</body>
+</html>
